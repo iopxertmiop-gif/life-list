@@ -165,6 +165,9 @@ document.querySelectorAll(".toggle-pass").forEach(btn => {
   });
 });
 
+
+
+
 // ===== وضع النهار والليل =====
 const themeToggle = document.getElementById("themeToggle");
 const savedTheme = localStorage.getItem("theme");
@@ -195,6 +198,7 @@ if (themeToggle) {
   });
 }
 
+
 // ===== نظام الليستات =====
 const taskForm = document.getElementById("taskForm");
 const taskInput = document.getElementById("taskInput");
@@ -208,6 +212,7 @@ let tasks = (JSON.parse(localStorage.getItem("tasks")) || []).map(function (t) {
   return typeof t === "string" ? { name: t, done: false } : t;
 });
 let filter = "all";
+let editing = null;
 
 function update() {
   localStorage.setItem("tasks", JSON.stringify(tasks));
@@ -253,14 +258,13 @@ function showTasks() {
       task.open = !task.open;
       update();
     });
-
-    const edit = makeButton("Edit", function () {
-      const newName = prompt("New name:", task.name);
-      if (newName && newName.trim()) {
-        task.name = newName.trim();
-        update();
-      }
-    });
+const edit = makeButton("Edit", function () {
+  editing = task;
+  taskInput.value = task.name;
+  document.getElementById("taskText").value = task.text || "";
+  taskForm.querySelector("button").textContent = "Save";
+  taskInput.focus();
+});
 
     const del = makeButton("Delete", function () {
       tasks.splice(tasks.indexOf(task), 1);
@@ -269,9 +273,8 @@ function showTasks() {
 
     const body = document.createElement("p");
     body.className = "task-body";
-    body.textContent = task.text || "No content";
+    body.textContent = task.text || "No co.ntent";
     body.hidden = !task.open;
-
     li.append(check, span, edit, del, body);
     taskList.append(li);
   });
@@ -285,13 +288,23 @@ function showTasks() {
   }
 }
 
+
 if (taskForm && taskInput) {
   taskForm.addEventListener("submit", function (e) {
     e.preventDefault();
     const name = taskInput.value.trim();
     if (name === "") return;
     const taskTextEl = document.getElementById("taskText");
-    tasks.push({ name: name, text: taskTextEl ? taskTextEl.value.trim() : "", done: false });
+    const text = document.getElementById("taskText").value.trim();
+
+if (editing && tasks.includes(editing)) {
+  editing.name = name;   // تعديل ليستا موجودة
+  editing.text = text;
+} else {
+  tasks.push({ name: name, text: text, done: false }); // ليستا جديدة
+}
+editing = null;
+taskForm.querySelector("button").textContent = "Add List";
     taskForm.reset();
     update();
   });

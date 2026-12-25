@@ -1,443 +1,725 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231A1714'/><path d='M20 30c12 0 24 4 30 12 6-8 18-12 30-12v42c-12 0-24 4-30 12-6-8-18-12-30-12V30z' fill='%23E88635'/></svg>">
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231A1714'/><path d='M20 30c12 0 24 4 30 12 6-8 18-12 30-12v42c-12 0-24 4-30 12-6-8-18-12-30-12V30z' fill='%23E88635'/></svg>"/>
+    <link rel="stylesheet" href="style.css"/>
     <title>Life book list</title>
-</head>
-<body>
-<!-- nav العلوي -->
-<header class="do_you">
-    <h1 title="LIFE-BOOK-LIST" class="ffrr"><i class="fa-solid fa-book"></i> LIFE-BOOK-LIST</h1>
-    <div class="h"> 
-    <form class="for_to" role="search" action="index.html">
-            <div class="Lmoor_poSh">
-               <a title="New book" href="#" class="fesbog">New book</a>
-               <a title="Download" href="#" class="to_what"><i class="fa-solid fa-cloud-arrow-down"></i> Download</a>
-               <a title="Login" href="meet.html" class="tio">Login</a>
-            </div>
-            <div class="joo">
-               <button id="themeToggle" type="button" title="Toggle Light/Dark Mode">
-                 <i class="fa-solid fa-sun"></i>
-                 <span>Light</span>
-               </button>
-               <a title="home" href="#" class="google"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a> 
-               <a title="Solutions" href="#" class="google">Solutions</a> 
-               <a title="Resources" href="#" class="google">Resources</a> 
-               <a title="Partners" href="#" class="google">Partners</a> 
-               <a title="New book" href="#taskInput" class="google">New book</a>
-               <a title="New book" href="#VASRT" class="pin_Gitfore">Select new list</a> 
-            </div>
-        <div class="go">
-          <button id="lala_her" type="button" class="flove"><i class="fa-solid fa-layer-group"></i> Categories</button>
+  </head>
+  <body>
+    <!-- nav العلوي -->
+    <header class="do_you">
+      <h1 title="LIFE-BOOK-LIST" class="ffrr">
+        <i class="fa-solid fa-book"></i> LIFE-BOOK-LIST
+      </h1>
+      <div class="h">
+        <form class="for_to" role="search" action="index.html">
+          <div class="Lmoor_poSh">
+            <a title="New book" href="#" class="fesbog">New book</a>
+            <a title="Download" href="#" class="to_what"><i class="fa-solid fa-cloud-arrow-down"></i> Download</a>
+            <a title="Login" href="meet.html" class="tio">Login</a>
+          </div>
+          <div class="joo">
+            <a title="home" href="#" class="google"
+              ><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a
+            >
+            <a title="Solutions" href="#" class="google">Solutions</a>
+            <a title="Resources" href="#" class="google">Resources</a>
+            <a title="Partners" href="#" class="google">Partners</a>
+            <a title="New book" href="#taskInput" class="google">New book</a>
+            <a title="New book" href="#VASRT" class="pin_Gitfore"
+              >Select new list</a
+            >
+          </div>
+          <div class="go">
             <div id="soper_hrro" class="social-media">
-              <a href="#" class="facebook-connection-link" aria-label="Facebook">
-              <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+              <a
+                href="#"
+                class="facebook-connection-link"
+                aria-label="Facebook"
+              >
+                <i class="fa-brands fa-facebook" aria-hidden="true"></i>
               </a>
-              <a href="https://www.instagram.com/no_xer.6" target="_blank" rel="noopener noreferrer" class="instagram-connection-link" aria-label="Instagram">
-              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              <a
+                href="https://www.instagram.com/no_xer.6"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="instagram-connection-link"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
               </a>
-              <a href="https://wa.me/201070168198" target="_blank" rel="noopener noreferrer" class="whatsapp-connection-link" aria-label="WhatsApp">
-              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              <a
+                href="https://wa.me/201070168198"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="whatsapp-connection-link"
+                aria-label="WhatsApp"
+              >
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
               </a>
-              <a href="https://github.com/yousseftook57-star" target="_blank" rel="noopener noreferrer" class="github-connection-link" aria-label="GitHub">
-              <i class="fa-brands fa-github" aria-hidden="true"></i>
-              </a>
-              <a href="#" class="tiktok-connection-link" aria-label="TikTok">
-              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
-              </a>
-            </div>
-          <a title="Download" href="#" class="goog"><i class="fa-solid fa-cloud-arrow-down"></i> Download</a>
-          <a title="Login" href="meet.html" class="tio"><i class="fa-solid fa-user-lock"></i> Login</a>
-          <button title="language" class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false">
-          <i class="fa-solid fa-globe" aria-hidden="true"></i>
-          <span>EN <i class="fa-solid fa-angle-down" aria-hidden="true"></i></span>
-          </button>
-    </div>
-    </form>  
-    </div>
-    <!-- nav المخفي -->
-    <div class="for_Addmor">
-        <nav title="More.." class="poto" id="btnYou">
-         <i class="fa-solid fa-list" aria-hidden="true"></i>
-        </nav>
-    <div id="meunAss" class="l">  
-        <h1>Links</h1> 
-    <form class="form_nit" role="search" action="index.html">
-        <input title="Searching" required type="text" name="search" placeholder="search..list" aria-label="search">
-        <button title="Search.." class="se_tol"><i class="fa-solid fa-magnifying-glass"></i></button>
-    </form>
-        <!-- lincss hiddent -->
-        <div class="h_to_start"> 
-        <div class="Lmoor_poSh">
-               <a title="New book" class="fesbog">New book</a>
-               <a title="Download" class="to_what"><i class="fa-solid fa-cloud-arrow-down"></i> Download</a>
-               <a title="Login" class="tio">Login</a>
-        </div>
-        <div class="no_goo">
-            <button id="sher" type="button" class="f-mylove"><i class="fa-solid fa-layer-group"></i> Categories</button>
-            <div id="my_sher" class="connections">
-              <a href="#" class="facebook-connection-link" aria-label="Facebook">
-              <i class="fa-brands fa-facebook" aria-hidden="true"></i>
-              </a>
-              <a href="https://www.instagram.com/no_xer.6" target="_blank" rel="noopener noreferrer" class="instagram-connection-link" aria-label="Instagram">
-              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
-              </a>
-              <a href="https://wa.me/201070168198" target="_blank" rel="noopener noreferrer" class="whatsapp-connection-link" aria-label="WhatsApp">
-              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-              </a>
-              <a href="https://github.com/yousseftook57-star" target="_blank" rel="noopener noreferrer" class="github-connection-link" aria-label="GitHub">
-              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <a
+                href="https://github.com/yousseftook57-star"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="github-connection-link"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
               </a>
               <a href="#" class="tiktok-connection-link" aria-label="TikTok">
-              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
               </a>
             </div>
-               <a title="home" href="#" class="pin_Gitfore"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a> 
-               <a title="Solutions" href="#" class="pin_Gitfore">Solutions</a> 
-               <a title="Resources" href="#" class="pin_Gitfore">Resources</a> 
-               <a title="Partners" href="#" class="pin_Gitfore">Partners</a> 
-               <a title="Eidetor boos" href="#" class="pin_Gitfore">Eidetor boos</a> 
-               <a title="New book" href="#" class="pin_Gitfore">New book</a> 
-        </div>
-        <div class="Divele_bar">
-            <a title="Login" href="meet.html" class="N_oHt">Login</a>
-            <a title="Download" class="DiveD"><i class="fa-solid fa-cloud-arrow-down"></i> Download</a>
-            <a href="#" title="Sharing"><i class="fa-solid fa-share"></i> Sharing</a>
-            <button title="language" class="Zindex" type="button" aria-haspopup="true" aria-expanded="false">
-            <i class="fa-solid fa-globe" aria-hidden="true"></i>
-            <span>
-            EN <i class="fa-solid fa-angle-down" aria-hidden="true"></i>
-            </span>
+            <button id="themeToggle" type="button" title="Toggle Light/Dark Mode">
+              <span>Light</span>
             </button>
+            <a title="Login" href="meet.html" class="tio"
+              ><i class="fa-solid fa-user-lock"></i> Login</a
+            >
+            <button
+              title="language"
+              class="lang-btn"
+              type="button"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              <i class="fa-solid fa-globe" aria-hidden="true"></i>
+              <span
+                >EN <i class="fa-solid fa-angle-down" aria-hidden="true"></i
+              ></span>
+            </button>
+            <button id="lala_her" type="button" class="flove">
+              <i class="fa-solid fa-layer-group"></i> Categories
+            </button>
+          </div>
+        </form>
+      </div>
+      <!-- nav المخفي -->
+      <div class="for_Addmor">
+        <nav title="More.." class="poto" id="btnYou">
+          <i class="fa-solid fa-list" aria-hidden="true"></i>
+            <!-- <button id="themeToggle" type="button" title="Toggle Light/Dark Mode">
+              <i class="fa-solid fa-sun">
+              </i><span>Light</span>
+            </button> -->
+        </nav>
+        <div id="meunAss" class="l">
+          <h1>Links</h1>
+          <form class="form_nit" role="search" action="index.html">
+            <input
+              title="Searching"
+              required
+              type="text"
+              name="search"
+              placeholder="search..list"
+              aria-label="search"
+            />
+            <button title="Search.." class="se_tol">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+          <!-- lincss hiddent -->
+          <div class="h_to_start">
+            <div class="Lmoor_poSh">
+              <a title="New book" class="fesbog">New book</a>
+              <a title="Download" class="to_what"
+                ><i class="fa-solid fa-cloud-arrow-down"></i> Download</a
+              >
+              <a title="Login" class="tio">Login</a>
+            </div>
+            <div class="no_goo">
+              <button id="sher" type="button" class="f-mylove">
+                <i class="fa-solid fa-layer-group"></i> Categories
+              </button>
+              <div id="my_sher" class="connections">
+                <a
+                  href="#"
+                  class="facebook-connection-link"
+                  aria-label="Facebook"
+                >
+                  <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                </a>
+                <a
+                  href="https://www.instagram.com/no_xer.6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="instagram-connection-link"
+                  aria-label="Instagram"
+                >
+                  <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+                <a
+                  href="https://wa.me/201070168198"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="whatsapp-connection-link"
+                  aria-label="WhatsApp"
+                >
+                  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                </a>
+                <a
+                  href="https://github.com/yousseftook57-star"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="github-connection-link"
+                  aria-label="GitHub"
+                >
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="#" class="tiktok-connection-link" aria-label="TikTok">
+                  <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                </a>
+              </div>
+              <a title="home" href="#" class="pin_Gitfore"
+                ><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a
+              >
+              <a title="Solutions" href="#" class="pin_Gitfore">Solutions</a>
+              <a title="Resources" href="#" class="pin_Gitfore">Resources</a>
+              <a title="Partners" href="#" class="pin_Gitfore">Partners</a>
+              <a title="Eidetor boos" href="#" class="pin_Gitfore"
+                >Eidetor boos</a
+              >
+              <a title="New book" href="#" class="pin_Gitfore">New book</a>
+            </div>
+            <div class="Divele_bar">
+              <a title="Login" href="meet.html" class="N_oHt">Login</a>
+              <a title="Download" class="DiveD"
+                ><i class="fa-solid fa-cloud-arrow-down"></i> Download</a
+              >
+              <a href="#" title="Sharing"
+                ><i class="fa-solid fa-share"></i> Sharing</a
+              >
+              <button
+                title="language"
+                class="Zindex"
+                type="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                <span>
+                  EN <i class="fa-solid fa-angle-down" aria-hidden="true"></i>
+                </span>
+              </button>
+            </div>
+          </div>
         </div>
-    </div>
-    </div>
-    </div>
-</header>
+      </div>
+    </header>
 
-<div id="toor" class="mohamed">
-    <div class="moon">
-    <button title="Close" class="close-modal" type="button" id="cl_btn"><i class="fa-solid fa-xmark"></i></button>
-    <h3>Implementation LIFEBOOKLIST</h3>
-    <p>
-        Over 5,000 companies 
-        are already implementing 
-        LIFE-BOOK-LIST through our Partners.
-        Submit your request to receive tailored
-        offers from our certified Partners.
-    </p>
-    <p>
-     <span class="ramsdan">Please note:</span>
-      This form is 
-      <span class="cv">NOT intended</span>
-       for technical support requests. If you need technical assistance, please visit our 
-       <span class="cv">LIFE-BOOK-LIST page.</span>
-     </p>
-    
-    <form class="var">
-         <h1 class="xxx">Leist name?</h1>
-             <input title="neme list" required class="hoero" type="text" placeholder="name">
-             <input title="your neme list" required class="hoero" type="text" placeholder="Your name">
-             <input title="emele to your" required class="hoero" type="text" placeholder="work e-mail ">
-             <input title="Phone" required class="hoero" type="text" placeholder="Phone">
-             <nav class="youpp">           
-             <a title="Add to more" class="vai" href="#"><i class="fa-solid fa-plus"></i> Add more</a>
-             </nav>
-        <select title="formes" aria-label="Main Lists" name="category" id="task-category">
-         <optgroup label="Afrecans">
-            <option>Egept</option>
-            <option>Tones</option>
-            <option>Moroco</option>
-            <option>Libya</option>
-            <option>Al gazaer</option>
-            <option>Morotanya</option>
-            <option>Layberya</option>
-            <option>El Sodan</option>
-         </optgroup>
-         <optgroup label="Asya">
-            <option>Suorya</option>
-            <option>Erag</option>
-            <option>Falasten</option>
-            <option>Gorden</option>
-            <option>Leabnan</option>
-            <option>Gatar</option>
-            <option>EL Emarat</option>
-         </optgroup>
-         <optgroup label="Oropa">
-            <option>Spanya</option>
-            <option>Fransa</option>
-            <option>Garmanya</option>
-            <option>Sewisra</option>
-            <option>Engeltra</option>
-            <option>Portogal</option>
-         </optgroup>
-       </select> 
-        <textarea title="Explsin your ago" placeholder="Explsin your ago" name="text"></textarea>
-        <button class="Git" title="Save">Get a Save</button>    
-    </form>
-    <p class="xxnx">Key challenges | Timeline | Best time to contact</p>
- </div>
-</div>
+    <div id="toor" class="mohamed">
+      <div class="moon">
+        <button title="Close" class="close-modal" type="button" id="cl_btn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h3>Implementation LIFEBOOKLIST</h3>
+        <p>
+          Over 5,000 companies are already implementing LIFE-BOOK-LIST through
+          our Partners. Submit your request to receive tailored offers from our
+          certified Partners.
+        </p>
+        <p>
+          <span class="ramsdan">Please note:</span>
+          This form is
+          <span class="cv">NOT intended</span>
+          for technical support requests. If you need technical assistance,
+          please visit our
+          <span class="cv">LIFE-BOOK-LIST page.</span>
+        </p>
 
-<!-- body new -->
-<div class="body_all">
-    <div class="boy_body">
+        <form class="var">
+          <h1 class="xxx">Leist name?</h1>
+          <input
+            title="neme list"
+            required
+            class="hoero"
+            type="text"
+            placeholder="name"
+          />
+          <input
+            title="your neme list"
+            required
+            class="hoero"
+            type="text"
+            placeholder="Your name"
+          />
+          <input
+            title="emele to your"
+            required
+            class="hoero"
+            type="text"
+            placeholder="work e-mail "
+          />
+          <input
+            title="Phone"
+            required
+            class="hoero"
+            type="text"
+            placeholder="Phone"
+          />
+          <nav class="youpp">
+            <a title="Add to more" class="vai" href="#"
+              ><i class="fa-solid fa-plus"></i> Add more</a
+            >
+          </nav>
+          <select
+            title="formes"
+            aria-label="Main Lists"
+            name="category"
+            id="task-category"
+          >
+            <optgroup label="Afrecans">
+              <option>Egept</option>
+              <option>Tones</option>
+              <option>Moroco</option>
+              <option>Libya</option>
+              <option>Al gazaer</option>
+              <option>Morotanya</option>
+              <option>Layberya</option>
+              <option>El Sodan</option>
+            </optgroup>
+            <optgroup label="Asya">
+              <option>Suorya</option>
+              <option>Erag</option>
+              <option>Falasten</option>
+              <option>Gorden</option>
+              <option>Leabnan</option>
+              <option>Gatar</option>
+              <option>EL Emarat</option>
+            </optgroup>
+            <optgroup label="Oropa">
+              <option>Spanya</option>
+              <option>Fransa</option>
+              <option>Garmanya</option>
+              <option>Sewisra</option>
+              <option>Engeltra</option>
+              <option>Portogal</option>
+            </optgroup>
+          </select>
+          <textarea
+            title="Explsin your ago"
+            placeholder="Explsin your ago"
+            name="text"
+          ></textarea>
+          <button class="Git" title="Save">Get a Save</button>
+        </form>
+        <p class="xxnx">Key challenges | Timeline | Best time to contact</p>
+      </div>
+    </div>
+
+    <!-- body new -->
+    <div class="body_all">
+      <div class="boy_body">
         <div class="letne_ana">
-            <a href="https://www.instagram.com/no_xer.6" target="_blank" rel="noopener noreferrer" class="instagram-connection-link" aria-label="Instagram"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/yousseftook57-star" target="_blank" rel="noopener noreferrer" class="github-connection-link" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-            <a href="#" target="_blank" rel="noopener noreferrer" class="github-connection-link" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-            <input id="valyou" class="le_moh_ana" title="search.." type="text" placeholder="search">
-            <a class="bpo-nav" href="#taskList"><i class="fa-solid fa-magnifying-glass"></i></a>
-            <a href="index.html" title="Refresh"><i class="fa-solid fa-rotate-right"></i></a>
-            <button type="button" title="seved list"><i class="fa-solid fa-heart"></i></button>
-            <button type="button" title="sitings"><i class="fa-solid fa-gear"></i></button>
-            <button type="button" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+          <a href="https://www.instagram.com/no_xer.6" target="_blank" rel="noopener noreferrer" class="instagram-connection-link" aria-label="Instagram"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/yousseftook57-star" target="_blank" rel="noopener noreferrer" class="github-connection-link" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="github-connection-link" aria-label="Email" ><i class="fa-solid fa-envelope"></i></a>
+          <input id="valyou" class="le_moh_ana" title="search.." type="text" placeholder="search"/>
+          <a class="bpo-nav" href="#taskList"><i class="fa-solid fa-magnifying-glass"></i></a>
+          <a href="index.html" title="Refresh"><i class="fa-solid fa-rotate-right"></i></a>
+          <button type="button" title="seved list">
+            <i class="fa-solid fa-heart"></i>
+          </button>
+
+          <button type="button" title="sitings">
+            <i class="fa-solid fa-gear"></i>
+          </button>
+
+          <button type="button" aria-label="Menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
         </div>
 
         <div class="css">
-        <div class="top_zero">
-          <span class="body_wlcome">Welcome To <span class="wlcome">LIFE-BOOK-LIST</span></span>
-          <p class="bade_seplash">It is a website for organizing lists and books</p>
-          <p class="seplash">
-            <strong class="body_wlcome">website Distinction</strong>
-            <span class="wlcome">LIFE-BOOK-LIST</span>
-            allows you to organize tasks in various ways and manage your own lists, with the option to save them within a forum.
-            <a class="semore" href="#">Lists</a>
-            We also provide you with the possibility of creating lists of books for browsing our letters.
+          <div class="top_zero">
+            <span class="body_wlcome">Welcome To <span class="wlcome">LIFE-BOOK-LIST</span></span>
+            <p class="bade_seplash">
+             It is a website for organizing lists and books
+            </p>
+            <p class="seplash">
+              <strong class="body_wlcome">website Distinction</strong>
+              <span class="wlcome">LIFE-BOOK-LIST</span>
+              allows you to organize tasks in various ways and manage your own
+              lists, with the option to save them within a forum.
+              <a class="semore" href="#">Lists</a>
+              We also provide you with the possibility of creating lists of
+              books for browsing our letters.
+            </p>
+          </div>
+          <div class="imeg">
+            <img src="photo_for.jpeg.jpeg" alt="LIFE-BOOK-LIST preview" />
+          </div>
+        </div>
+
+        <h2 class="h_tow">Select About</h2>
+        <div class="milcver">
+          <div class="free_to_free">
+            For organizing pages and lists with significant advantages. A
+            website that allows you to organize all your tasks and more.
+            <a href="#">Tap to start your own lists</a> to more
+          </div>
+          <div class="free_to_free">
+            For organizing pages and lists with significant advantages. A
+            website that allows you to organize all your tasks and more.
+            <a href="#">Tap to start your own lists</a> life more
+          </div>
+          <div class="free_to_free">
+            Executing your tasks with great precision and professionalism. A
+            website that allows you to organize all your tasks and more.
+            <a href="#">Tap to start your own lists</a> go more
+          </div>
+          <div class="free_to_free">
+            We offer a service that involves organizing tasks and creating books
+            for you that contain these tasks. <a href="#">Go To lestes</a> list
+            to new
+          </div>
+        </div>
+
+        <div class="coloco">
+          <h3 class="go_jnew">The Mechanics of Composition</h3>
+          <p class="go_new">
+            How to design your own menu in
+            <span class="bowlcome">LIFE-BOOK-LIST</span>
           </p>
+          <h4 class="go_jew">
+            To Get To know <i title="info" class="fa-solid fa-circle-info"></i>
+          </h4>
         </div>
-        <div class="imeg"><img src="photo_for.jpeg.jpeg" alt="LIFE-BOOK-LIST preview"></div>
-    </div>
 
-    <h2 class="h_tow">Select About</h2>
-    <div class="milcver">
-        <div class="free_to_free">For organizing pages and lists with significant advantages. A website that allows you to organize all your tasks and more. <a href="#">Tap to start your own lists</a> to more</div>
-        <div class="free_to_free">For organizing pages and lists with significant advantages. A website that allows you to organize all your tasks and more.  <a href="#">Tap to start your own lists</a> life more</div>
-        <div class="free_to_free">Executing your tasks with great precision and professionalism. A website that allows you to organize all your tasks and more.  <a href="#">Tap to start your own lists</a> go more</div>
-        <div class="free_to_free">We offer a service that involves organizing tasks and creating books for you that contain these tasks. <a href="#">Go To lestes</a> list to new</div>
-    </div>
+        <div class="j_nwe">
+          <div class="all_divs">
+            <div class="radee_one">
+              <span class="asd">1 Step one :</span>
+              Click the plus button on the left to create your own list.
+            </div>
+            <div class="radee_tow">
+              <span class="asd">2 Step two :</span>
+              Click on "Create List" on the left-hand side, then create your
+              list.
+            </div>
+            <div class="radee_thre">
+              <span class="asd">3 Step three :</span>
+              Register, then create a list from anywhere.
+            </div>
+            <div class="radee_thre">
+              <span class="asd">4 Step four :</span>
+              Read the site's instructions and follow the steps to create your
+              own.
+            </div>
+          </div>
+          <div class="tow_all_divs">
+            <div class="prageraph_newtrn">
+              For organizing pages and lists with significant advantages.
+              website that allows you to organize all your tasks and more. Tap
+              to start your own liststo more For organizing pages and lists with
+              significant advantages. website that allows you to organize all
+              your tasks and more. Tap to start your own lists life more
+            </div>
+            <div class="tow_all">
+              <span>tr grgrl</span>
+              <div class="p_newtrn"></div>
+            </div>
+          </div>
+        </div>
 
-    <div class="coloco">
-    <h3 class="go_jnew">The Mechanics of Composition</h3>
-    <p class="go_new">How to design your own menu in <span class="bowlcome">LIFE-BOOK-LIST</span></p>
-    <h4 class="go_jew">To Get To know <i title="info" class="fa-solid fa-circle-info"></i></h4>
-    </div>
+        <div
+          style="
+            border-bottom: 0.2px solid var(--border-subtle);
+            margin: 40px 0;
+          "
+        ></div>
+        <h5 class="larg_lebole">Styleng Booksis lobeng:</h5>
+        <div class="hobinnpute">Tacis Class Moree..!</div>
 
-    <div class="j_nwe">
-        <div class="all_divs">
-        <div class="radee_one">
-            <span class="asd">1 Step one :</span>
-            Click the plus button on the left to create your own list.
-        </div>
-        <div class="radee_tow">
-            <span class="asd">2 Step two :</span>
-            Click on "Create List" on the left-hand side, then create your list.
-        </div>
-        <div class="radee_thre">
-            <span class="asd">3 Step three :</span>
-            Register, then create a list from anywhere.
-        </div>
-        <div class="radee_thre">
-            <span class="asd">4 Step four :</span>
-            Read the site's instructions and follow the steps to create your own.
-        </div>
-     </div>
-    <div class="tow_all_divs">
-    <div class="prageraph_newtrn">     
-      For organizing pages and lists with significant advantages. website that allows you to organize all your tasks and more. Tap to start your own liststo more
-      For organizing pages and lists with significant advantages. website that allows you to organize all your tasks and more.  Tap to start your own lists life more
-    </div>    
-        <div class="tow_all">
-        <span>tr grgrl</span>
-        <div class="p_newtrn"></div>
-        </div>
-        </div>
-    </div>
-
-    <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
-    <h5 class="larg_lebole">Styleng Booksis lobeng:</h5>
-    <div class="hobinnpute">Tacis Class Moree..!</div>
-
-    <div class="retayo_you">
-        <div class="bof_styleing_loping">
-        <div class="cegeone_fir">
-            <div class="free_themor">
-                <span class="moTy">Photo mero Select <i title="info" class="fa-solid fa-circle-info"></i></span>
-                <img src="photo_for.jpeg.jpeg" alt="">
+        <div class="retayo_you">
+          <div class="bof_styleing_loping">
+            <div class="cegeone_fir">
+              <div class="free_themor">
+                <span class="moTy"
+                  >Photo mero Select
+                  <i title="info" class="fa-solid fa-circle-info"></i
+                ></span>
+                <img src="photo_for.jpeg.jpeg" alt="" />
                 <a class="la_yame_topher" href="#"><li>Lops To Viforet</li></a>
                 <div class="go_ahTilophen">
-                    <p>
-                    <span class="to_qip_cow">For organizing pages and lists with significant</span> 
-                    advantages. website that allows
-                    you to organize all your tasks and more. Tap to start your own liststo more
-                    For organizing pages and lists with significant advantages. website that allows 
-                    </p>
+                  <p>
+                    <span class="to_qip_cow"
+                      >For organizing pages and lists with significant</span
+                    >
+                    advantages. website that allows you to organize all your
+                    tasks and more. Tap to start your own liststo more For
+                    organizing pages and lists with significant advantages.
+                    website that allows
+                  </p>
                 </div>
+              </div>
             </div>
-        </div>
-        </div>
+          </div>
 
-        <div id="VASRT" class="di_goherv">
-            <h5 class="class_let_input_type_moree">Class Let Input Type Moree..</h5>
+          <div id="VASRT" class="di_goherv">
+            <h5 class="class_let_input_type_moree">
+              Class Let Input Type Moree..
+            </h5>
             <div class="ramadan">
-            <p class="Toulote">New neme list your neme!</p>
-            <div class="metgir_man">
+              <p class="Toulote">New neme list your neme!</p>
+              <div class="metgir_man">
                 <label class="git-label" for="git_had_1">STP1:</label>
-                <input id="git_had_1" type="text" value="My list 1" readonly>
-            </div>
-            <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
-            <p class="Toulote">Type phone your notificashn</p>
-            <div class="metgir_man">
+                <input id="git_had_1" type="text" value="My list 1" readonly />
+              </div>
+              <div
+                style="
+                  border-bottom: 0.2px solid var(--border-subtle);
+                  margin: 40px 0;
+                "
+              ></div>
+              <p class="Toulote">Type phone your notificashn</p>
+              <div class="metgir_man">
                 <label class="git-label" for="git_had_2">STP2:</label>
-                <input id="git_had_2" type="text" value="+20100000000" readonly>
-            </div>
-            <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
-            <p class="Toulote">New neme list your neme!</p>
-            <div class="metgir_man">
+                <input
+                  id="git_had_2"
+                  type="text"
+                  value="+20100000000"
+                  readonly
+                />
+              </div>
+              <div
+                style="
+                  border-bottom: 0.2px solid var(--border-subtle);
+                  margin: 40px 0;
+                "
+              ></div>
+              <p class="Toulote">New neme list your neme!</p>
+              <div class="metgir_man">
                 <label class="git-label" for="git_had_3">STP3:</label>
-                <input id="git_had_3" type="text" value="My list 1" readonly>
+                <input id="git_had_3" type="text" value="My list 1" readonly />
+              </div>
             </div>
-            </div>
-        </div>
+          </div>
 
-        <div>
+          <div>
             <p class="yoyr_gf">Type phone your notificashn</p>
             <div class="metgir_man">
-                <input type="text" value="+20100000000" readonly>
+              <input type="text" value="+20100000000" readonly />
             </div>
-            <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
+            <div
+              style="
+                border-bottom: 0.2px solid var(--border-subtle);
+                margin: 40px 0;
+              "
+            ></div>
             <p class="Toulote">New neme list your neme!</p>
             <div class="metgir_man">
-                <input type="text" value="My list 1" readonly>
+              <input type="text" value="My list 1" readonly />
             </div>
-            <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
+            <div
+              style="
+                border-bottom: 0.2px solid var(--border-subtle);
+                margin: 40px 0;
+              "
+            ></div>
             <p class="Toulote">Finesh log list foukc to button (Seving)</p>
             <div class="metgir_man">
-                <button id="wigx" type="button">Sev</button>
+              <button id="wigx" type="button">Sev</button>
             </div>
+          </div>
         </div>
-    </div>
 
-    <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
+        <div
+          style="
+            border-bottom: 0.2px solid var(--border-subtle);
+            margin: 40px 0;
+          "
+        ></div>
 
-    <div class="collection">
-        <h3 class="red">Collection:</h3>
-        <div class="beforr">
+        <div class="collection">
+          <h3 class="red">Collection:</h3>
+          <div class="beforr">
             <div class="ij"><i class="fa-solid fa-link"></i></div>
             <h4 class="gm">Sharing</h4>
-            <p class="talio">Share your lists with others and collaborate on them.</p>
-        </div>
-        <div class="beforr">
+            <p class="talio">
+              Share your lists with others and collaborate on them.
+            </p>
+          </div>
+          <div class="beforr">
             <div class="ij"><i class="fa-solid fa-feather"></i></div>
             <h4 class="gm">Customization</h4>
-            <p class="talio">Personalize your lists with different themes and layouts.</p>
-        </div>
-        <div class="beforr">
+            <p class="talio">
+              Personalize your lists with different themes and layouts.
+            </p>
+          </div>
+          <div class="beforr">
             <div class="ij"><i class="fa-solid fa-circle-down"></i></div>
             <h4 class="gm">interface</h4>
-            <p class="talio">A list interface that you can open from any screen.</p>
-        </div>
-        <div class="beforr">
+            <p class="talio">
+              A list interface that you can open from any screen.
+            </p>
+          </div>
+          <div class="beforr">
             <div class="ij"><i class="fa-brands fa-squarespace"></i></div>
             <h4 class="gm">Try this</h4>
             <p class="talio">Give it a shot and see how it works for you!</p>
+          </div>
         </div>
-    </div>
 
-    <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
+        <div
+          style="
+            border-bottom: 0.2px solid var(--border-subtle);
+            margin: 40px 0;
+          "
+        ></div>
 
-    <div class="coection">
-        <h3 class="red">Collection:</h3>
-        <div class="beforr">
+        <div class="coection">
+          <h3 class="red">Collection:</h3>
+          <div class="beforr">
             <div class="ij"><i class="fa-solid fa-pen"></i></div>
             <h4 class="gm">amendment</h4>
-            <p class="talio">Editing and organizing the books being created, along with structuring them.</p>
-        </div>
-        <div class="beforr">
+            <p class="talio">
+              Editing and organizing the books being created, along with
+              structuring them.
+            </p>
+          </div>
+          <div class="beforr">
             <div class="ij"><i class="fa-solid fa-circle-up"></i></div>
             <h4 class="gm">Creating your lists</h4>
-            <p class="talio">Create your own lists and share them with those you love, or keep them private.</p>
-        </div>
-        <div class="beforr">
+            <p class="talio">
+              Create your own lists and share them with those you love, or keep
+              them private.
+            </p>
+          </div>
+          <div class="beforr">
             <div class="ij"><i class="fa-solid fa-fire"></i></div>
             <h4 class="gm">Notifications</h4>
-            <p class="talio">Stay updated with the latest changes and activities in your lists.</p>
-        </div>
-        <div class="beforr">
+            <p class="talio">
+              Stay updated with the latest changes and activities in your lists.
+            </p>
+          </div>
+          <div class="beforr">
             <div class="ij"><i class="fa-solid fa-paper-plane"></i></div>
             <h4 class="gm">Notifications</h4>
-            <p class="talio">Stay updated with the latest changes and activities in your lists.</p>
+            <p class="talio">
+              Stay updated with the latest changes and activities in your lists.
+            </p>
+          </div>
         </div>
-    </div>
 
-    <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
+        <div
+          style="
+            border-bottom: 0.2px solid var(--border-subtle);
+            margin: 40px 0;
+          "
+        ></div>
 
-    <!-- نظام الليستات -->
-    <h2 class="tk-title">Your Lists</h2>
-    <section class="tasks">
+        <!-- نظام الليستات -->
+        
+        <section class="tasks"><h2 class="tk-title">Your Lists</h2>
         <form id="taskForm">
-            <input id="taskInput" type="text" placeholder="List Name" aria-label="List Name">
+        <input id="taskInput" type="text" placeholder="List Name" aria-label="List Name"/>
             <button type="submit">Add List</button>
-            <textarea id="taskText" placeholder="Write your list here..."></textarea>
-        </form>
-        <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
-        <p id="taskCounter" dir="rtl"></p>
-        <div class="task-filters" dir="rtl">
+            <textarea id="taskText" placeholder="Write your list."></textarea>
+          </form>
+          <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
+          <p id="taskCounter" dir="rtl"></p>
+          <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
+          <div class="task-filters" dir="rtl">
             <button type="button" class="active" data-filter="all">All</button>
             <button type="button" data-filter="active">The Rest</button>
             <button type="button" data-filter="done">Finished</button>
             <button type="button" id="clearDone">Delete whats finished</button>
-            <select id="sortTasks" aria-label="Sort lists">
-              <option value="custom">Custom Order</option>
-              <option value="newest">Newest First</option>
-              <option value="oldest">Oldest First</option>
-              <option value="priority">By Priority</option>
-            </select>
-        </div>
-        <p id="taskEmpty" dir="rtl">There are no lists here yet.</p>
-        <ul id="taskList" dir="rtl"></ul>
-    </section>
-    <div style="border-bottom: 0.2px solid var(--border-subtle); margin: 40px 0;"></div>
-</div>
-</div>
+            <!-- <select id="sortTasks" aria-label="Sort lists">
+                <option value="custom">Custom Order</option>
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+                <option value="priority">By Priority</option>
+            </select> -->
+          </div>
+          <p id="taskEmpty" dir="rtl">. There are no lists here yet</p>
+          <ul id="taskList" dir="rtl"></ul>
+        </section>
+        <!-- FOOTER_ONE NEW BODY -->
 
-<!-- form التسجيل اسم جديد لي ليست -->
-<div id="menu" class="hoverto">
-    <button title="Close" class="close-modal" type="button" id="close-btn"><i class="fa-solid fa-xmark"></i></button>
-    <h3>Implementation LIFEBOOKLIST</h3>
-    <p>
-        Over 5,000 companies 
-        are already implementing 
-        LIFE-BOOK-LIST through our Partners.
-        Submit your request to receive tailored
-        offers from our certified Partners.
-    </p>
-    <p>
-     <span class="wendow">Please note:</span>
-      This form is 
-      <span class="cv">NOT intended</span>
-       for technical support requests. If you need technical assistance, please visit our 
-       <span class="cv">LIFE-BOOK-LIST page.</span>
-     </p>
-    
-    <form class="var">
-         <h1 class="xxx">Leist name?</h1>
-             <input title="neme list" required class="hoero" type="text" placeholder="name">
-             <input title="your neme list" required class="hoero" type="text" placeholder="Your name">
-             <input title="emele to your" required class="hoero" type="text" placeholder="work e-mail ">
-             <input title="Phone" required class="hoero" type="text" placeholder="Phone">
-             <nav class="youpp">           
-             <a title="Add to more" class="vai" href="#"><i class="fa-solid fa-plus"></i> Add more</a>
-             </nav>
-        <select title="formes" aria-label="Main Lists" name="category" id="task-category-modal">
-         <optgroup label="Afrecans">
+<footer class="site-footer">
+  <h3>LIFE-BOOK-LIST</h3>
+  <p class="cv_uo">A website for organizing lists and books.</p>
+  <div class="footer-links">
+    <a href="https://github.com/yousseftook57-star" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="https://www.instagram.com/no_xer.6" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://wa.me/201070168198" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+  <p class="copy">&copy; 2026 LIFE-BOOK-LIST</p>
+</footer>
+
+      </div>
+    </div>
+
+    <!-- form التسجيل اسم جديد لي ليست -->
+    <div id="menu" class="hoverto">
+      <button title="Close" class="close-modal" type="button" id="close-btn">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <h3>Implementation LIFEBOOKLIST</h3>
+      <p>
+        Over 5,000 companies are already implementing LIFE-BOOK-LIST through our
+        Partners. Submit your request to receive tailored offers from our
+        certified Partners.
+      </p>
+      <p>
+        <span class="wendow">Please note:</span>
+        This form is
+        <span class="cv">NOT intended</span>
+        for technical support requests. If you need technical assistance, please
+        visit our
+        <span class="cv">LIFE-BOOK-LIST page.</span>
+      </p>
+
+      <form class="var">
+        <h1 class="xxx">Leist name?</h1>
+        <input
+          title="neme list"
+          required
+          class="hoero"
+          type="text"
+          placeholder="name"
+        />
+        <input
+          title="your neme list"
+          required
+          class="hoero"
+          type="text"
+          placeholder="Your name"
+        />
+        <input
+          title="emele to your"
+          required
+          class="hoero"
+          type="text"
+          placeholder="work e-mail "
+        />
+        <input
+          title="Phone"
+          required
+          class="hoero"
+          type="text"
+          placeholder="Phone"
+        />
+        <nav class="youpp">
+          <a title="Add to more" class="vai" href="#"
+            ><i class="fa-solid fa-plus"></i> Add more</a
+          >
+        </nav>
+        <select
+          title="formes"
+          aria-label="Main Lists"
+          name="category"
+          id="task-category-modal"
+        >
+          <optgroup label="Afrecans">
             <option>Egept</option>
             <option>Tones</option>
             <option>Moroco</option>
@@ -446,8 +728,8 @@
             <option>Morotanya</option>
             <option>Layberya</option>
             <option>El Sodan</option>
-         </optgroup>
-         <optgroup label="Asya">
+          </optgroup>
+          <optgroup label="Asya">
             <option>Suorya</option>
             <option>Erag</option>
             <option>Falasten</option>
@@ -455,113 +737,252 @@
             <option>Leabnan</option>
             <option>Gatar</option>
             <option>EL Emarat</option>
-         </optgroup>
-         <optgroup label="Oropa">
+          </optgroup>
+          <optgroup label="Oropa">
             <option>Spanya</option>
             <option>Fransa</option>
             <option>Garmanya</option>
             <option>Sewisra</option>
             <option>Engeltra</option>
             <option>Portogal</option>
-         </optgroup>
-       </select> 
-        <textarea title="Explsin your ago" placeholder="Explsin your ago" name="text"></textarea>
-        <button class="Git" title="Save">Get a Save</button>    
-    </form>
-    <p class="xxnx">Key challenges | Timeline | Best time to contact</p>
-</div>
+          </optgroup>
+        </select>
+        <textarea
+          title="Explsin your ago"
+          placeholder="Explsin your ago"
+          name="text"
+        ></textarea>
+        <button class="Git" title="Save">Get a Save</button>
+      </form>
+      <p class="xxnx">Key challenges | Timeline | Best time to contact</p>
+    </div>
 
-<!-- ال nav الجانبي -->
-<div class="Mot_blac_topE">
-    <div class="but_ton">
+    <!-- ال nav الجانبي -->
+    <div class="Mot_blac_topE">
+      <div class="but_ton">
         <span class="born">Lists</span>
-        <button title="New Lest" id="add-btn" type="button" class="vaiber"><i class="fa-solid fa-plus"></i></button>
-       <div class="dto">
-        <a href="#" title="New group list" class="you"><i class="fa-solid fa-rectangle-list"></i> New group</a>
-        <a href="#" title="New List" class="you"><i class="fa-solid fa-rectangle-list"></i>New List</a>
-        <a href="#" title="New work" class="ibot"><i class="fa-solid fa-rectangle-list"></i>New work</a>
-        <a href="#" title="New Tasks" class="ibot"><i class="fa-solid fa-rectangle-list"></i>New Tasks</a>
-        <a href="#" title="Shopping" class="thre">Shopping</a>
-        <a href="#" title="My pins">My pins</a>
-        <a href="#" title="Solutions">Solutions</a>
-        <a href="#" title="Resources">Resources</a>
-        <a href="#" title="Ahy bitrix 24">Ahy bitrif</a>
-        <a href="#" title="Eidetor boos">Eidetor boos</a> 
-        <a href="por.html" title="Especially" class="thre"><i class="fa-solid fa-user" aria-hidden="true"></i> Especially</a>
-        <a href="#" title="Sharing"><i class="fa-solid fa-share"></i> Sharing</a>
-        <a id="ilove_you" href="#" title="sing up"><i class="fa-solid fa-user-lock"></i> Sing Up</a>
+        <button title="New Lest" id="add-btn" type="button" class="vaiber">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="dto">
+          <a href="#" title="New group list" class="you"
+            ><i class="fa-solid fa-rectangle-list"></i> New group</a
+          >
+          <a href="#" title="New List" class="you"
+            ><i class="fa-solid fa-rectangle-list"></i>New List</a
+          >
+          <a href="#" title="New work" class="ibot"
+            ><i class="fa-solid fa-rectangle-list"></i>New work</a
+          >
+          <a href="#" title="New Tasks" class="ibot"
+            ><i class="fa-solid fa-rectangle-list"></i>New Tasks</a
+          >
+          <a href="#" title="Shopping" class="thre">Shopping</a>
+          <a href="#" title="My pins">My pins</a>
+          <a href="#" title="Solutions">Solutions</a>
+          <a href="#" title="Resources">Resources</a>
+          <a href="#" title="Ahy bitrix 24">Ahy bitrif</a>
+          <a href="#" title="Eidetor boos">Eidetor boos</a>
+          <a href="por.html" title="Especially" class="thre"
+            ><i class="fa-solid fa-user" aria-hidden="true"></i> Especially</a
+          >
+          <a href="#" title="Sharing"
+            ><i class="fa-solid fa-share"></i> Sharing</a
+          >
+          <a id="ilove_you" href="#" title="sing up"
+            ><i class="fa-solid fa-user-lock"></i> Sing Up</a
+          >
           <div id="melover" class="you_live closed">
-              <div class="dingUp">
-                  <form class="my_love">
-                      <button title="Close" type="button" class="close-modal" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-                      <h2>LOG To <span class="Sman">LIFEBOOKLIST</span><i class="fa-solid fa-arrow-up-from-bracket"></i></h2>
-                      <p>YOUR AGO LOGIN</p>
-                      <label for="melover-name">NAME?</label>
-                      <input title="name" id="melover-name" type="text" name="name" placeholder="?" required>
-                      <input title="emele" id="melover-email" type="email" name="email" placeholder="you@mail.com" required>
-                      <input title="phone" id="melover-phone" type="tel" name="phone" placeholder="01xxxxxxxxx" dir="ltr" required>
-                      <input title="password" id="melover-password" type="password" name="password" placeholder="••••••••" required>
-                      <button title="Save" type="submit" class="login-btn">Entrance</button>
-                      <p>Register and get additional benefits with the site. <span class="San">LIFEBOOKLIST</span>To register, visit the registration page.<a title="SING UP" class="lala" href="meet.html">SING UP</a></p>
-                  </form>
-              </div>
-          </div>
-        <a href="#" title="Settings"><i class="fa-solid fa-gear"></i> Settings</a>
-        </div>
-    </div>
-</div>
-
-<!-- nav buttom -->
-<div class="buttom_nav">
-    <a title="home" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
-    <a title="search" href="#valyou"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
-    <a title="Settings"><i class="fa-solid fa-gear"></i> Settings</a>
-    <a title="profile" href="#"><i class="fa-solid fa-user" aria-hidden="true"></i> Profile</a>
-    <a class="cairo" id="UTtF" href="#" title="sing up"><i class="fa-solid fa-user-lock"></i> Sing Up</a>
-        <div id="head" class="modal-box hahaha">
             <div class="dingUp">
-                <form class="my_lov">
-                    <button title="Close" type="button" class="close-modal" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-                    <h2>LOG To <span class="Sman">LIFEBOOKLIST</span><i class="fa-solid fa-arrow-up-from-bracket"></i></h2>
-                    <p>YOUR AGO LOGIN</p>
-                    <label for="head-name">NAME?</label>
-                    <input title="name" id="head-name" type="text" name="name" placeholder="?" required>
-                    <input id="head-email" type="email" name="email" placeholder="example@mail.com" required>
-                    <input id="head-phone" type="tel" name="phone" placeholder="01xxxxxxxxx" dir="ltr" required>
-                    <input id="head-password" type="password" name="password" placeholder="••••••••" required>
-                    <button type="submit" class="login-btn">Entrance</button>
-                    <p>Register and get additional benefits with the site. <span class="San">LIFEBOOKLIST</span>To register, visit the registration page.<a title="SING UP" class="lala" href="meet.html">SING UP</a></p>
-                </form>
+              <form class="my_love">
+                <button
+                  title="Close"
+                  type="button"
+                  class="close-modal"
+                  aria-label="Close"
+                >
+                  <i class="fa-solid fa-xmark"></i>
+                </button>
+                <h2>
+                  LOG To <span class="Sman">LIFEBOOKLIST</span
+                  ><i class="fa-solid fa-arrow-up-from-bracket"></i>
+                </h2>
+                <p>YOUR AGO LOGIN</p>
+                <label for="melover-name">NAME?</label>
+                <input
+                  title="name"
+                  id="melover-name"
+                  type="text"
+                  name="name"
+                  placeholder="?"
+                  required
+                />
+                <input
+                  title="emele"
+                  id="melover-email"
+                  type="email"
+                  name="email"
+                  placeholder="you@mail.com"
+                  required
+                />
+                <input
+                  title="phone"
+                  id="melover-phone"
+                  type="tel"
+                  name="phone"
+                  placeholder="01xxxxxxxxx"
+                  dir="ltr"
+                  required
+                />
+                <input
+                  title="password"
+                  id="melover-password"
+                  type="password"
+                  name="password"
+                  placeholder="••••••••"
+                  required
+                />
+                <button title="Save" type="submit" class="login-btn">
+                  Entrance
+                </button>
+                <p>
+                  Register and get additional benefits with the site.
+                  <span class="San">LIFEBOOKLIST</span>To register, visit the
+                  registration page.<a
+                    title="SING UP"
+                    class="lala"
+                    href="meet.html"
+                    >SING UP</a
+                  >
+                </p>
+              </form>
             </div>
+          </div>
+          <a href="#" title="Settings"
+            ><i class="fa-solid fa-gear"></i> Settings</a
+          >
         </div>
-    <nav title="More.." class="poto" id="navBorn">
-      <i class="fa-solid fa-bars"></i>
-    </nav>
-</div>
-
-<div id="alownBorn" class="nenga">
-    <div class="max_nengexo">
-        <span class="to_alawng">Lists</span>
-        <button title="New Lest" id="rool" type="button" class="no_varto"><i class="fa-solid fa-plus"></i></button>
-       <div class="flix_box">
-        <a href="#" title="New group list" class="mow"><i class="fa-solid fa-rectangle-list"></i> New group</a>
-        <a href="#" title="New List" class="mow"><i class="fa-solid fa-rectangle-list"></i>New List</a>
-        <a href="#" title="New work" class="boo"><i class="fa-solid fa-rectangle-list"></i>New work</a>
-        <a href="#" title="New Tasks" class="boo"><i class="fa-solid fa-rectangle-list"></i>New Tasks</a>
-        <a href="#" title="Shopping" class="too">Shopping</a>
-        <a href="#" title="My pins">My pins</a>
-        <a href="#" title="Solutions">Solutions</a>
-        <a href="#" title="Resources">Resources</a>
-        <a href="#" title="Ahy bitrix 24">Ahy bitrif</a>
-        <a href="#" title="Eidetor boos">Eidetor boos</a> 
-        <a href="por.html" title="Especially" class="mac_boov"><i class="fa-mosaic fa-solid fa-user"></i> Especially</a>
-        <a href="#" title="Sharing"><i class="fa-solid fa-share"></i> Sharing</a>
-        <a href="meet.html" title="sing up"><i class="fa-solid fa-user-lock"></i> Sing Up</a>
-        <a href="#" title="Settings"><i class="fa-solid fa-gear"></i> Settings</a>
-       </div>
+      </div>
     </div>
-</div>
 
-<script src="no.js"></script>
-</body>
+    <!-- nav buttom -->
+    <div class="buttom_nav">
+      <a title="home" href="index.html"
+        ><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a
+      >
+      <a title="search" href="#valyou"
+        ><i class="fa-solid fa-magnifying-glass"></i> Search</a
+      >
+      <a title="profile" href="#"
+        ><i class="fa-solid fa-user" aria-hidden="true"></i> Profile</a
+      >
+      <a class="cairo" id="UTtF" href="#" title="sing up"
+        ><i class="fa-solid fa-user-lock"></i> Sing Up</a
+      >
+      <div id="head" class="modal-box hahaha">
+        <div class="dingUp">
+          <form class="my_lov">
+            <button
+              title="Close"
+              type="button"
+              class="close-modal"
+              aria-label="Close"
+            >
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h2>
+              LOG To <span class="Sman">LIFEBOOKLIST</span
+              ><i class="fa-solid fa-arrow-up-from-bracket"></i>
+            </h2>
+            <p>YOUR AGO LOGIN</p>
+            <label for="head-name">NAME?</label>
+            <input
+              title="name"
+              id="head-name"
+              type="text"
+              name="name"
+              placeholder="?"
+              required
+            />
+            <input
+              id="head-email"
+              type="email"
+              name="email"
+              placeholder="example@mail.com"
+              required
+            />
+            <input
+              id="head-phone"
+              type="tel"
+              name="phone"
+              placeholder="01xxxxxxxxx"
+              dir="ltr"
+              required
+            />
+            <input
+              id="head-password"
+              type="password"
+              name="password"
+              placeholder="••••••••"
+              required
+            />
+            <button type="submit" class="login-btn">Entrance</button>
+            <p>
+              Register and get additional benefits with the site.
+              <span class="San">LIFEBOOKLIST</span>To register, visit the
+              registration page.<a title="SING UP" class="lala" href="meet.html"
+                >SING UP</a
+              >
+            </p>
+          </form>
+        </div>
+      </div>
+      <nav title="More.." class="poto" id="navBorn">
+        <i class="fa-solid fa-bars"></i>
+      </nav>
+    </div>
+
+    <div id="alownBorn" class="nenga">
+      <div class="max_nengexo">
+        <span class="to_alawng">Lists</span>
+        <button title="New Lest" id="rool" type="button" class="no_varto">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="flix_box">
+          <a href="#" title="New group list" class="mow"
+            ><i class="fa-solid fa-rectangle-list"></i> New group</a
+          >
+          <a href="#" title="New List" class="mow"
+            ><i class="fa-solid fa-rectangle-list"></i>New List</a
+          >
+          <a href="#" title="New work" class="boo"
+            ><i class="fa-solid fa-rectangle-list"></i>New work</a
+          >
+          <a href="#" title="New Tasks" class="boo"
+            ><i class="fa-solid fa-rectangle-list"></i>New Tasks</a
+          >
+          <a href="#" title="Shopping" class="too">Shopping</a>
+          <a href="#" title="My pins">My pins</a>
+          <a href="#" title="Solutions">Solutions</a>
+          <a href="#" title="Resources">Resources</a>
+          <a href="#" title="Ahy bitrix 24">Ahy bitrif</a>
+          <a href="#" title="Eidetor boos">Eidetor boos</a>
+          <a href="por.html" title="Especially" class="mac_boov"
+            ><i class="fa-mosaic fa-solid fa-user"></i> Especially</a
+          >
+          <a href="#" title="Sharing"
+            ><i class="fa-solid fa-share"></i> Sharing</a
+          >
+          <a href="meet.html" title="sing up"
+            ><i class="fa-solid fa-user-lock"></i> Sing Up</a
+          >
+          <a href="#" title="Settings"
+            ><i class="fa-solid fa-gear"></i> Settings</a
+          >
+        </div>
+      </div>
+      
+    </div>
+    <script src="no.js"></script>
+  </body>
 </html>

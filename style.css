@@ -40,16 +40,13 @@ body.light-mode {
   --input-bg: #ffffff;
   --input-focus: #faf7f4;
 }
-
 a {
   text-decoration: none;
 }
-
 body {
   background-color: var(--bg-nav);
   color: var(--nav-text);
   transition: all 0.3s;
-  padding-bottom: 70px;
   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
 }
 
@@ -131,7 +128,6 @@ h1 {
 
 #themeToggle:hover {
   background-color: var(--bn-nav);
-  border-color: var(--bpo-nav);
 }
 
 #themeToggle i {
@@ -326,7 +322,7 @@ h1 {
 
 .buttom_nav a:hover,
 .buttom_nav .nonm_phne:hover {
-  color: var(--bpo-nav);
+  color: var(--bx-nav);
 }
 
 .vaiber_nobool {
@@ -542,7 +538,7 @@ textarea:focus {
 .max_nengexo a {
   color: var(--nav-text);
   transition-duration: 0.3s;
-  padding: 7px 10px;
+  padding: 20px 10px;
   border-radius: 8px;
 }
 
@@ -905,7 +901,7 @@ body.light-mode .modal-box {
   position: fixed;
   display: flex;
   right: 5px;
-  top: 9px;
+  top: 15px;
   color: var(--bx-nav);
   font-size: 1.5rem;
   transition-duration: 0.2s;
@@ -950,7 +946,7 @@ body.light-mode .modal-box {
   width: 100%;
   max-width: 420px;
   padding: 15px 17px;
-  border-radius: 50px;
+  border-radius: 10px;
   border: 1px solid var(--border-subtle);
   background-color: var(--bg-nav);
   color: var(--nav-text);
@@ -994,8 +990,8 @@ body.light-mode .modal-box {
 
 .letne_ana a.bpo-nav {
   font-size: 1rem;
-  padding: 10px 20px;
-  border-radius: 50px;
+  padding: 13px 17px;
+  border-radius: 10px;
   color: var(--bpo-nav);
   background-color: var(--bg-nav) !important;
 }
@@ -1180,7 +1176,7 @@ body.light-mode .modal-box {
 }
 
 .free_to_free:hover {
-  box-shadow: 0px 0px 10px rgba(217, 112, 26, 0.55);
+  border: 1px solid var(--bpo-nav);
   transform: translateY(-10px);
 }
 
@@ -1501,7 +1497,8 @@ body.light-mode .modal-box {
 }
 
 .beforr:hover {
-  box-shadow: 0px 0px 10px rgba(217, 112, 26, 0.35);
+  /* box-shadow: 0px 0px 5px rgba(255, 255, 255, 0.35); */
+  border: 1px solid var(--bpo-nav);
   transform: translateY(-10px);
 }
 
@@ -1680,7 +1677,7 @@ body.light-mode .modal-box {
   }
   h1,
   .fa-book {
-    font-size: 15px;
+    font-size: 16px;
   }
   .but_ton {
     display: none;
@@ -1822,7 +1819,7 @@ body.light-mode .modal-box {
 
 @media (max-width: 370px) {
   .buttom_nav a {
-    font-size: 8px;
+    font-size: 10px;
   }
   .f-mylove {
     display: none;
@@ -1848,12 +1845,17 @@ body.light-mode .modal-box {
 @media (max-width: 235px) {
   h1,
   .fa-book {
-    font-size: 15px;
+    font-size: 16px;
   }
   .go_jnew {
-    font-size: 0.4rem;
+    font-size: 16px;
     padding: 7px;
   }
+  .go_jnew:hover {
+  background-color: var(--bf-nav);
+  color: var(--bx-nav);
+  box-shadow: 0px 4px 0px rgba(217, 112, 26, 0.767);
+}
   .there_betg_one {
     display: none;
   }
@@ -1905,16 +1907,20 @@ body.light-mode .modal-box {
 }
 
 @media (max-width: 340px) {
-  .do_you,
   .do_you h1 {
     min-width: 0;
-  }
+
+  } 
+  .do_you {
+  padding: 25px 14px;
+  min-width: 0;
+}
   .do_you h1 {
-    font-size: 13px;
+    font-size: 16px;
     white-space: normal;
   }
   .buttom_nav {
-    gap: 4px;
+    gap: 7px;
     padding: 10px 4px;
   }
   .buttom_nav a,
@@ -1922,7 +1928,7 @@ body.light-mode .modal-box {
     min-width: 0;
   }
   .buttom_nav .poto {
-    padding: 4px;
+    padding: 5px;
   }
 }
 
@@ -2085,6 +2091,10 @@ body.light-mode .modal-box {
   outline: none;
   background: var(--input-bg);
   color: var(--bx-nav);
+  transition-duration: 0.3s;
+}
+#taskInput:focus{
+  background: var(--bv-nav);
 }
 
 #taskForm button,
@@ -2092,15 +2102,16 @@ body.light-mode .modal-box {
   padding: 10px 18px;
   border: none;
   border-radius: 10px;
-  background: var(--bpo-nav);
-  color: var(--bx-nav);
+  background: var(--bz-nav);
+  color: var(--bx-ver);
   cursor: pointer;
 }
-
 #taskList {
   list-style: none;
   padding: 0;
   margin-top: 16px;
+  /* background: var(--bn-nav);/ */
+  /* border-radius: 20px; */
 }
 
 .task-item {
@@ -2113,12 +2124,15 @@ body.light-mode .modal-box {
   margin-bottom: 10px;
   border: 1px solid var(--border-subtle);
   border-radius: 10px;
+  
 }
-
 .task-item span {
   flex: 1;
   min-width: 0;
   overflow-wrap: anywhere;
+  border: 1px solid var(--border-subtle);
+  padding: 7px;
+  border-radius: 10px;
 }
 
 .task-item.done span {
@@ -2148,7 +2162,7 @@ body.light-mode .modal-box {
   flex-wrap: wrap;
   justify-content: center;
   gap: 8px;
-  margin-top: 12px;
+  margin-top: 32px;
 }
 
 .task-filters button {
@@ -2185,4 +2199,50 @@ body.light-mode .modal-box {
   width: 100%;
   white-space: pre-line;
   overflow-wrap: anywhere;
+}
+
+
+/* footer */
+.site-footer {
+  margin-top: 100px;
+  padding: 30px 30px 0px 30px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+.site-footer h3, .cv_uo {
+  color: var(--bf-nav);
+  margin-bottom: 8px;
+}
+.cv_uo {
+  color: var(--bx-nav);
+  margin: 10px 0px;
+  font-size: 1.1rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 18px 0;
+  font-size: 1.5rem;
+}
+
+.footer-links a {
+  color: var(--bx-nav);
+  transition-duration: 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--bpo-nav);
+}
+
+.site-footer .copy {
+  font-size: 0.85rem;
+  color: var(--bz-nav);
+  border-top: 1px solid var(--border-subtle) ;
+  padding: 25px 0px;
 }
